@@ -1,0 +1,22 @@
+.courses{
+    background-color: aqua;
+    color:antiquewhite;
+    text-align: center;
+    display:flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+
+}
+.course{
+    width: 100px;
+}
+/*pseduo class selector*/
+
+.course::nth-child(odd){
+    background-color: rgb(235, 220, 245);
+}
+.course:nth-child(even){
+    background-color: rgb(5, 1, 126);
+}
+

@@ -1,0 +1,16 @@
+img[alt]{
+    border: 5px solid red;
+}
+img[alt="Hello"]{
+    border: 5px solid rgb(0, 255, 0);
+
+}
+img[src^="./images/network"]{
+    border: 5px solid rgb(208, 0, 255);
+}
+img[src$=".jpg"]{
+    border: 5px solid rgb(255, 0, 179);
+}
+img[src*="file"]{
+    border: 5px solid rgb(0, 221, 255);
+}

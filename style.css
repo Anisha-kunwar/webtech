@@ -1,0 +1,28 @@
+/*Universal Css Selector*/
+*{
+    margin:0;
+    padding: 0;
+}
+
+h1{
+    text-align: center;
+    border:2px solid rgb(128, 21, 0);
+    padding:10px;
+    margin:10px;
+    
+}
+p{
+    color:blue;
+
+}
+
+/*Class selector*/
+.group{
+    color:blueviolet;
+}
+#a{
+    border: 2px solid palevioletred;
+
+}
+
+
